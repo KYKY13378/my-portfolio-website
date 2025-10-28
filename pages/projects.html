@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Личный сайт студента</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Артём Ким</div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="projects.html" class="active">Проекты</a></li>
+                    <li><a href="diary.html">Дневник</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects-page">
+            <div class="projects-header">
+                <h1>Мои проекты</h1>
+                <p>Здесь собраны все мои учебные и личные работы</p>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="html">HTML/CSS</button>
+                    <button class="filter-btn" data-filter="js">JavaScript</button>
+                    <button class="filter-btn" data-filter="react">React</button>
+                    <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+                </div>
+            </section>
+
+            <section class="projects-container">
+                <!-- Все проекты -->
+                <div class="projects-category active" id="all-projects">
+                    <div class="projects-grid">
+                        <div class="project-card" data-categories="html">
+                            <div class="project-icon">🌐</div>
+                            <h3>Личный сайт-портфолио</h3>
+                            <p>ага щас</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <button class="project-details-btn">Подробнее</button>
+                        </div>
+                        
+                        <div class="project-card" data-categories="bootstrap">
+                            <div class="project-icon">💼</div>
+                            <h3>Корпоративный сайт</h3>
+                            <p>Многостраничный сайт компании с Bootstrap</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                            <button class="project-details-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTML/CSS проекты -->
+                <div class="projects-category" id="html-projects">
+                    <div class="empty-state">
+                        <div class="empty-icon">📁</div>
+                        <h3>Здесь пока нет проектов</h3>
+                        <p>Проекты по HTML/CSS скоро появятся</p>
+                    </div>
+                </div>
+
+                <!-- JavaScript проекты -->
+                <div class="projects-category" id="js-projects">
+                    <div class="empty-state">
+                        <div class="empty-icon">📁</div>
+                        <h3>Здесь пока нет проектов</h3>
+                        <p>JavaScript проекты находятся в разработке</p>
+                    </div>
+                </div>
+
+                <!-- React проекты -->
+                <div class="projects-category" id="react-projects">
+                    <div class="empty-state">
+                        <div class="empty-icon">📁</div>
+                        <h3>Здесь пока нет проектов</h3>
+                        <p>React приложения появятся в ближайшее время</p>
+                    </div>
+                </div>
+
+                <!-- Bootstrap проекты -->
+                <div class="projects-category" id="bootstrap-projects">
+                    <div class="empty-state">
+                        <div class="empty-icon">📁</div>
+                        <h3>Здесь пока нет проектов</h3>
+                        <p>Bootstrap проекты скоро будут добавлены</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Модальное окно для деталей проекта -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title">Название проекта</h2>
+            <div class="modal-description" id="modal-description">
+                Описание проекта будет здесь
+            </div>
+            <div class="modal-tech">
+                <h4>Используемые технологии:</h4>
+                <div id="modal-tech-tags"></div>
+            </div>
+            <div class="modal-links">
+                <a href="#" id="modal-live-link" target="_blank" class="modal-link">
+                    🌐 Живая версия
+                </a>
+                <a href="#" id="modal-code-link" target="_blank" class="modal-link">
+                    💻 Исходный код
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Артём Ким</h3>
+                <p>Студент-разработчик</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📧 student@edu.ru</p>
+                <p>📱 GitHub: ivan-petrov</p>
+                <p>📍 Москва, Россия</p>
+            </div>
+            <div class="footer-section">
+                <h4>Быстрые ссылки</h4>
+                <a href="../index.html">Главная</a>
+                <a href="diary.html">Дневник</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Артём Ким. Все права не защищены.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/projects.js"></script>
+</body>
+</html>

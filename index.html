@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный сайт студента-разработчика</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Артём Ким</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="pages/projects.html">Проекты</a></li>
+                    <li><a href="pages/diary.html">Дневник</a></li>
+                    <li><a href="pages/contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero секция -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Привет! Я студент<br>группы ЭФБО-18-24</h1>
+                    <p>Увлекаюсь веб-разработкой и создаю современные digital-решения</p>
+                    <a href="assets/resume.pdf" class="btn" download>
+                        📄 Скачать резюме
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/student-photo.jpg" alt="Фото студента">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция навыков -->
+        <section class="skills-section">
+            <h2>Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 90%;"></div>
+                    </div>
+                    <p class="skill-description">Семантическая верстка, Flexbox, Grid, анимации</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 80%;"></div>
+                    </div>
+                    <p class="skill-description">ES6+, DOM manipulation, асинхронное программирование</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Bootstrap</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 85%;"></div>
+                    </div>
+                    <p class="skill-description">Адаптивная верстка, компоненты, кастомизация</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">React</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 60%;"></div>
+                    </div>
+                    <p class="skill-description">Компоненты, хуки, управление состоянием</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 75%;"></div>
+                    </div>
+                    <p class="skill-description">Контроль версий, ветвление, пулл-реквесты</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Figma</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 70%;"></div>
+                    </div>
+                    <p class="skill-description">Прототипирование, дизайн-системы, макеты</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция лучших проектов -->
+        <section class="featured-projects">
+            <h2>Лучшие проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🌐</div>
+                    <h3>Личный блог</h3>
+                    <p>Адаптивный блог с системой комментариев и поиском</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">📱</div>
+                    <h3>Todo приложение</h3>
+                    <p>Интерактивное приложение для управления задачами</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">LocalStorage</span>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">🛒</div>
+                    <h3>Интернет-магазин</h3>
+                    <p>Прототип магазина с корзиной и фильтрацией</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">🎮</div>
+                    <h3>Игра "угадайка"</h3>
+                    <p>Карточная игра на запоминание с таймером</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">CSS3</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta">
+                <a href="pages/projects.html" class="btn secondary">
+                    👀 Смотреть все проекты
+                </a>
+            </div>
+        </section>
+
+        <!-- Секция обо мне -->
+        <section class="about-section">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>Обо мне</h2>
+                    <p>
+                        Я начинающий фронтенд-разработчик с страстью к созданию красивых 
+                        и функциональных веб-приложений. В настоящее время учусь на 2 курсе.
+                    </p>
+                    <p>
+                        Люблю изучать новые технологии и применять их в реальных проектах. 
+                        В свободное время участвую в хакатонах и изучаю современные фреймворки.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">52+</span>
+                            <span class="stat-label">Завершенных проектов</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Технологий изучено</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">54</span>
+                            <span class="stat-label">Года обучения</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-me.jpg" alt="Рабочее место">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Ким Артём</h3>
+                <p>Студент-разработчик</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📧 student@edu.ru</p>
+                <p>📱 GitHub: окак</p>
+                <p>📍 Москва, Россия</p>
+            </div>
+            <div class="footer-section">
+                <h4>Быстрые ссылки</h4>
+                <a href="pages/projects.html">Проекты</a>
+                <a href="pages/diary.html">Дневник</a>
+                <a href="pages/contacts.html">Контакты</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025.Ким Артем</p>
+        </div>
+    </footer>
+
+    <script>
+        // Анимация появления элементов при скролле
+        document.addEventListener('DOMContentLoaded', function() {
+            // Анимация прогресс-баров
+            const skillLevels = document.querySelectorAll('.skill-level');
+            
+            const animateOnScroll = () => {
+                skillLevels.forEach(level => {
+                    const rect = level.getBoundingClientRect();
+                    const isVisible = rect.top < window.innerHeight && rect.bottom >= 0;
+                    
+                    if (isVisible && !level.classList.contains('animated')) {
+                        const width = level.getAttribute('data-width') || level.style.width;
+                        level.style.width = '0%';
+                        
+                        setTimeout(() => {
+                            level.style.width = width;
+                            level.classList.add('animated');
+                        }, 200);
+                    }
+                });
+            };
+
+            // Устанавливаем исходные ширины
+            skillLevels.forEach(level => {
+                const width = level.style.width;
+                level.setAttribute('data-width', width);
+                level.style.width = '0%';
+            });
+
+            // Запускаем анимацию при загрузке и скролле
+            animateOnScroll();
+            window.addEventListener('scroll', animateOnScroll);
+
+            // Плавная прокрутка для якорей
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

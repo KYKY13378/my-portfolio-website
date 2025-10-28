@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный дневник - Личный сайт студента</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Ким Артём</div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="projects.html">Проекты</a></li>
+                    <li><a href="diary.html" class="active">Дневник</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="diary-page">
+        <div class="diary-header">
+            <h1>Мой учебный прогресс</h1>
+            <p>Отслеживание моего образовательного пути и достижений</p>
+        </div>
+        
+        <section class="progress-timeline">
+            <h2>История обучения</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item completed">
+                    <span class="date">15 дек</span>
+                    <span class="task">Верстка макета сайта</span>
+                    <span class="status">Завершено</span>
+                </div>
+                <div class="timeline-item completed">
+                    <span class="date">10 дек</span>
+                    <span class="task">JavaScript основы</span>
+                    <span class="status">Завершено</span>
+                </div>
+                <div class="timeline-item in-progress">
+                    <span class="date">05 дек</span>
+                    <span class="task">Работа с формами</span>
+                    <span class="status">В процессе</span>
+                </div>
+                <div class="timeline-item in-progress">
+                    <span class="date">01 дек</span>
+                    <span class="task">Адаптивный дизайн</span>
+                    <span class="status">В процессе</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция текущих курсов в стиле главной страницы -->
+        <section class="skills-section">
+            <h2>Текущие курсы</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Веб-разработка</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 90%;"></div>
+                    </div>
+                    <p class="skill-description">Полный цикл создания веб-приложений</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 70%;"></div>
+                    </div>
+                    <p class="skill-description">Основы и продвинутые концепции JS</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">React</span>
+                        <span class="skill-percentage">50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 50%;"></div>
+                    </div>
+                    <p class="skill-description">Современный фронтенд фреймворк</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Базы данных</span>
+                        <span class="skill-percentage">40%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 40%;"></div>
+                    </div>
+                    <p class="skill-description">SQL и проектирование баз данных</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Node.js</span>
+                        <span class="skill-percentage">30%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 30%;"></div>
+                    </div>
+                    <p class="skill-description">Серверная разработка на JavaScript</p>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 85%;"></div>
+                    </div>
+                    <p class="skill-description">Система контроля версий</p>
+                </div>
+            </div>
+        </section>
+
+        <button class="add-entry-btn">➕ Добавить новую запись</button>
+    </main>
+
+    <footer>
+        <p>© 2025 Контакты</p>
+    </footer>
+
+    <script>
+        // Анимация появления прогресс-баров
+        document.addEventListener('DOMContentLoaded', function() {
+            const skillLevels = document.querySelectorAll('.skill-level');
+            
+            skillLevels.forEach(level => {
+                // Сохраняем оригинальную ширину
+                const width = level.style.width;
+                // Сбрасываем ширину для анимации
+                level.style.width = '0%';
+                
+                // Запускаем анимацию с задержкой
+                setTimeout(() => {
+                    level.style.width = width;
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>
